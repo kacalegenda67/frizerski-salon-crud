@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Page Title</title>
+    <link rel='stylesheet' href='main.css'>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="wrap">
+        <div id="header">
+            <h2>Frizerski Salon</h2>
+        </div>
+        <div id="main">
+            <div id="rezervacija">
+            <p>Rezervisite tretman: </p>
+            <p>Ime: </p> 
+            <input type="text" id="ime">
+            <p>Prezime: </p> 
+            <input type="text" id="prezime">
+            <p>Datum: </p>
+            <input type="date" id="datum">
+            <p>Vreme: </p> 
+            <select name="vreme" id="vreme" style="width: 100px;">
+                <option value="09:00">09:00</option>
+                <option value="9:30">09:30</option>
+                <option value="10:00">10:00</option>
+                <option value="10:30">10:30</option>
+                <option value="11:00">11:00</option>
+                <option value="11:30">11:30</option>
+                <option value="12:00">12:00</option>
+                <option value="12:30">12:30</option>
+                <option value="13:00">13:00</option>
+                <option value="13:30">13:30</option>
+                <option value="14:00">14:00</option>
+                <option value="14:30">14:30</option>
+                <option value="15:00">15:00</option>
+                <option value="15:30">15:30</option>
+                <option value="16:00">16:00</option>
+                <option value="16:30">16:30</option>
+                <option value="17:00">17:00</option>
+                <option value="17:30">17:30</option>
+                <option value="18:00">18:00</option>
+                <option value="18:30">18:30</option>
+                <option value="19:00">19:00</option>
+                <option value="19:30">19:30</option>
+                <option value="20:00">20:00</option>
+            </select><br>
+            <p>Tretman: </p>
+            <select name="tretman" id="tretman" style="width: 100px;">
+                <option value="Sisanje">Sisanje</option>
+                <option value="Farbanje">Farbanje</option>
+                <option value="Feniranje">Feniranje</option>
+                <option value="Uvijanje">Uvijanje</option>
+                <option value="Nadogradjivanje">Nadogradnja</option>
+                <option value="Personalna frizura">Personalna frizura</option>
+            </select><br><br>
+            <button id="potvrdi">Potvrdi</button>
+            </div>
+            <div id="pronadji">
+                <p>Pronadjite svoj tretman: </p>
+                <input type="text" name="" id="searchId">
+                <button id="pronadjiMusteriju">Pronadji informacije</button>
+                <p>Informacije: </p>
+                <p id="info"></p>
+            </div>
+            <div id="izmeni">
+                <p>Izmenite svoj tretman: </p>
+                <input type="text" name="" id="searchId2">
+                <button id="izmeniTretman">Izmenite svoj tretman</button>
+                <p id="izmenaTretmana"></p>
+            </div>
+            
+        </div>
+        <div id="footer">
+            <p>Katarina Rajic</p>
+        </div>
+    </div>
+</body>
+</html>

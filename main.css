@@ -1,0 +1,156 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #FAF7F2;
+    color: #333333;
+}
+
+#wrap {
+    margin: 0 auto;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- Header (Zaglavlje) --- */
+#header {
+    display: flex;
+    background-color: #FFFFFF;
+    width: 100vw;
+    height: 12vh;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid #EAE5DC;
+}
+
+#header h2 {
+    margin: 0;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #4A4A4A;
+}
+
+/* --- Glavni Deo (Layout sa 3 kolone) --- */
+#main {
+    display: flex;
+    width: 100vw;
+    height: 76vh;
+}
+
+/* Zajednički stilovi za sve 3 kolone (Rezervacija, Pronađi, Izmeni) */
+#rezervacija, #pronadji, #izmeni {
+    flex: 1;
+    padding: 30px;
+    box-sizing: border-box; /* Sprečava da padding kvari širinu */
+    height: 76vh;
+    overflow-y: auto; /* Dodaje scroll ako sadržaj pređe visinu */
+    border-right: 1px solid #EAE5DC;
+    background-color: #FFFFFF;
+    transition: background-color 0.3s;
+}
+
+/* Poslednja kolona ne treba da ima desnu ivicu */
+#izmeni {
+    border-right: none;
+}
+
+/* Blagi vizuelni kontrast za srednju kolonu da razbije monotoniju */
+#pronadji {
+    background-color: #FDFBF7;
+}
+
+/* --- Tipografija unutar kolona --- */
+#main p {
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #666666;
+}
+
+/* Naslovi sekcija (prvi paragraf u svakoj koloni) */
+#main p:first-child {
+    font-size: 18px;
+    color: #222222;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #D9D2C5;
+    padding-bottom: 5px;
+}
+
+/* --- Forme (Inputi i Select polja) --- */
+input[type="text"], 
+input[type="date"], 
+select {
+    width: 100%; /* Automatski se šire koliko god je kolona široka */
+    max-width: 250px; /* Ali ne dozvoljavamo da budu preveliki */
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #D9D2C5;
+    border-radius: 4px;
+    background-color: #FAFAFA;
+    font-size: 14px;
+    color: #333333;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+input:focus, select:focus {
+    border-color: #A39683; /* Tamnija bež kada se klikne na polje */
+    background-color: #FFFFFF;
+}
+
+/* --- Dugmići (Buttons) --- */
+button {
+    background-color: #4A4A4A;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+button:hover {
+    background-color: #333333;
+}
+
+button:active {
+    transform: scale(0.98); /* Blagi efekat pritiska pri kliku */
+}
+
+/* Specifično dugme za brisanje (već smo mu dali inline stil, ali ovde ga ulepšavamo) */
+#obrisiMusteriju {
+    background-color: #C94C4C !important;
+    margin-left: 10px;
+}
+
+#obrisiMusteriju:hover {
+    background-color: #B03A3A !important;
+}
+
+/* --- Ispis rezultata (Informacije i Izmena) --- */
+#info {
+    font-weight: 400 !important;
+    line-height: 1.6;
+    background-color: #F5F2EB;
+    padding: 15px;
+    border-radius: 4px;
+    border-left: 4px solid #A39683;
+}
+
+#izmenaTretmana {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px dashed #D9D2C5;
+}
+
+/* --- Footer (Podnožje) --- */
+#footer {
+    background-color: #FFFFFF;
+    width: 100vw;
+    height: 12vh;
+    border-top: 1px solid #EAE5DC;
+}
